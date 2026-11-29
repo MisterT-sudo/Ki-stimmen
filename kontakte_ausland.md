@@ -167,6 +167,7 @@ Quelle der Daten: Websuche (Website-Fußzeilen, Registerdienste), Stand 17.11.20
 | Footprints Podiatry | Ulverstone, TAS | appointments@footprintspodiatry.com | gesendet 27.11. | Podologie, Adresse aus Gemeindeverzeichnis |
 | Teeth in Place | Bendigo/Castlemaine, VIC | hello@teethinplace.com.au | gesendet 27.11. | Zahnarzt, Adresse aus Suchergebnis |
 | Animal Medical Centre | Launceston, TAS | admin@animalmedicaltas.com.au | gesendet 28.11. | Tierarzt, lt. Verzeichnis lokal geführt |
+| Smithfield Veterinary | Smithfield (Cairns), QLD | smithfieldvet@gmail.com | gesendet 29.11. | Tierarzt, lt. Verzeichnis lokal geführt |
 
 ## Neuseeland
 

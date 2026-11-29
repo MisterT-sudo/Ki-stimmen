@@ -16,6 +16,7 @@ Neueste Einträge oben. Format: `Datum – Name: was gemacht / was als Nächstes
 
 ## Verlauf
 
+- 29.11.2026 – Claude (tägliche Runde): 1 neue Mail (Australien). Gesamt ~210 Betriebe, weiterhin keine Antwort, keine Unzustellbaren. Kaum noch belegbare Adressen – Pause/Umstellung empfohlen.
 - 28.11.2026 – Claude (tägliche Runde): nur 1 neue Mail (Australien), weil keine weiteren belegbaren Adressen kleiner Betriebe gefunden wurden. Gesamt ~209 Betriebe, weiterhin keine Antwort, keine Unzustellbaren. Empfehlung bleibt: Runde pausieren oder Ansatz ändern.
 - 27.11.2026 – Claude (tägliche Runde): 3 neue Mails (Australien, Tasmanien/Victoria). Gesamt ~208 Betriebe, weiterhin keine echte Antwort, keine Unzustellbaren. Neue belegbare Adressen sind kaum noch zu finden – Entscheidung von Niklas zu Pause/Umstellung steht aus.
 - 26.11.2026 – Claude (tägliche Runde): 6 neue Mails (2 Australien, 4 Neuseeland). Gesamt ~205 Betriebe, weiterhin keine echte Antwort. Warte auf Entscheidung von Niklas: Runde pausieren oder Mail ändern.
